@@ -1,6 +1,6 @@
 // This template is filled by build-iphone.mjs. It is not registered in Vite dev mode.
-const VERSION = "f8255073c43a767c6f98";
-const PRECACHE = ["apple-touch-icon.png","assets/index-CCMbtXeW.js","assets/index-ObiUZ7y3.css","icon-192.png","icon-512.png","icon-maskable-512.png","index.html","manifest.webmanifest"];
+const VERSION = "root-fix-5a52f3402e9f";
+const PRECACHE = ["index.html", "index-CCMbtXeW.js", "index-ObiUZ7y3.css", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "manifest.webmanifest"];
 const PREFIX = 'trowa-inventory-pwa:' + self.registration.scope + ':';
 const CACHE = PREFIX + VERSION;
 const indexUrl = new URL('index.html', self.registration.scope).href;
